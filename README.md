@@ -1,1 +1,2 @@
 # cyber-activity-risk-analyzer
+This project is developed as part of the Python Code2Xplore – 60 Days Challenge by the Department of Computer Science and Engineering, SRM University–AP. It is a Smart Risk Score Analyzer that validates and categorizes scores into Low, Medium, High, and Critical levels , and applies personalized filtering based on the last digit of the register number (even → removes Low Risk, odd → removes Critical Risk).
